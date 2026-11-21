@@ -2,6 +2,8 @@
 
 # paas-migrate
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/paas-migrate&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/paas-migrate&ref=main&action=edit)
+
 Registers Hanzo services on the PaaS (**platform.hanzo.ai**) via its API and
 triggers a deploy — so they build/run **through the platform** (not GitHub
 Actions) and show up in the one dashboard with monitoring.
